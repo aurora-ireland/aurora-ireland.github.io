@@ -11,7 +11,7 @@ profile:
   more_info: >
     <div style="text-align: right;">
       <p>Moore Postdoctoral Fellow</p>
-      <p>at the Leinweber Institute for Theoretical Physics</p>
+      <p>Leinweber Institute for Theoretical Physics</p>
       <p> at Stanford University</p>
     </div>
 
