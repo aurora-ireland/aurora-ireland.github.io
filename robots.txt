@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://aurora-ireland.github.io/sitemap.xml
