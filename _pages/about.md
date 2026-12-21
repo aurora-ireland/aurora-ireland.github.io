@@ -10,9 +10,9 @@ profile:
   image_circular: true # crops the image to make it circular
   more_info: >
     <div style="text-align: right;">
-      <p>Varian Physics Lab 356</p>
-      <p>382 Via Pueblo</p>
-      <p>Stanford, CA 94305</p>
+      <p>Moore Postdoctoral Fellow</p>
+      <p>Leinweber Institute for Theoretical Physics</p>
+      <p>Stanford University</p>
     </div>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
