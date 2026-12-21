@@ -1,7 +1,7 @@
 ---
 layout: default
 permalink: /blog/
-title: Miscellaneous Writing
+title: Writing
 nav: true
 nav_order: 5
 pagination:
