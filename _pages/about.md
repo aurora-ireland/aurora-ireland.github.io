@@ -16,8 +16,6 @@ profile:
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 
-{% include pub-style.html %}
-
 announcements:
   enabled: true # includes a list of news items
   scrollable: true # adds a vertical scroll bar if there are more than 3 news items
@@ -30,3 +28,5 @@ latest_posts:
 ---
 
 I am a theoretical physicist interested in what the early universe can teach us about fundamental physics. My research spans early-universe cosmology and high-energy theory, combining formal theory with phenomenological model building to make predictions that can ultimately be tested against cosmological data.
+
+{% include pub-style.html %}
