@@ -11,8 +11,8 @@ profile:
   more_info: >
     <div style="text-align: right;">
       <p>Moore Postdoctoral Fellow</p>
-      <p>Leinweber Institute for Theoretical Physics</p>
-      <p> at Stanford University</p>
+      <p>Leinweber Institute for Theoretical Physics at</p>
+      <p>Stanford University</p>
     </div>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
