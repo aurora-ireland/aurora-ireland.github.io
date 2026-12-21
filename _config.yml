@@ -230,6 +230,16 @@ kramdown:
 # Includes & excludes
 include: ["_pages"]
 exclude:
+  - _posts/201*
+  - _posts/202[0-5]*
+  - _projects/
+  - _books/
+  - _teachings/
+  - _pages/books.md
+  - _pages/dropdown.md
+  - _pages/plugins.md
+  - _pages/profiles.md
+  - _pages/repositories.md
   - AGENTS.md
   - al-folio-upgrade-report.md
   - bin/
@@ -251,6 +261,7 @@ exclude:
   - gems/
   - migrations/
   - vendor
+  
 keep_files:
   - CNAME
   - .nojekyll
