@@ -1,8 +1,8 @@
 ---
 layout: about
-title: About Me
+title: Home
 permalink: /
-subtitle: Opinions are my own (and correct).
+subtitle: 
 
 profile:
   align: right
