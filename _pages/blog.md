@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /blog/
-title: Miscellaneous writing
+title: Writing
 nav: true
 nav_order: 5
 pagination:
