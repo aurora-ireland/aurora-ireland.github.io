@@ -19,11 +19,7 @@ nav_order: 1
 A few paragraphs on what you do.
 
 <div class="row mt-3">
-  <div class="col-sm-6">
-    <div style="border: 2px solid black; padding: 5px;">
-      {% include figure.liquid path="assets/img/research/second.png" class="img-fluid rounded" %}
-    </div>
-  </div>
+  <div class="col-sm-6">{% include figure.liquid path="assets/img/research/wigner.png" class="img-fluid rounded" %}</div>
 </div>
 <div class="caption">Caption text.</div>
 
