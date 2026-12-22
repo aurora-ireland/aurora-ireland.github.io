@@ -19,11 +19,11 @@ nav_order: 1
 A few paragraphs on what you do.
 
 <div class="row mt-3">
-  <div class="col-sm-6">{% include figure.liquid path="assets/img/research/wigner.png" class="img-fluid rounded" %}</div>
+  <div class="col-sm-6">{% include figure.liquid path="assets/img/wigner.png" class="img-fluid rounded" %}</div>
 </div>
 <div class="caption">Caption text.</div>
 
-### Selected work
+#### Selected work
 
 <div class="publications">
 {% bibliography --query @*[key=Ireland:2026txt || key=Ireland:2026hmy] --group_by none %}
