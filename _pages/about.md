@@ -31,4 +31,8 @@ latest_posts:
 
 I am a theoretical physicist interested in what the early universe can teach us about fundamental physics. My research spans early-universe cosmology and high-energy theory, combining formal theory with phenomenological model building to make predictions that can ultimately be tested against cosmological data.
 
+My work encompasses a broad range of topics, including cosmic inflation, primordial black holes, gravitational waves, CMB B-mode polarization, cosmological phase transitions, dark matter, and beyond-the-Standard-Model physics more generally. A common theme using the early universe as a laboratory for probing physical processes and fundamental interactions at scales inaccessible to terrestrial experiments. 
+
+A central focus of my recent research has been understanding how quantum coherence in inflationary perturbations evolves on super-horizon scales, and whether it can leave observable imprints in the statistics of the fluctuations that seed cosmic structure. I am particularly drawn to the unique opportunities cosmology offers to make empirical progress on foundational questions in physics, such as how gravity and quantum mechanics fit together.
+
 {% include pub-style.html %}
