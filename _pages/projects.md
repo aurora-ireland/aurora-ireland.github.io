@@ -10,13 +10,14 @@ nav_order: 1
 <style>
   .lead-statement {
     font-size: 1.15rem;
-    font-weight: 600;
+    font-weight: 400;
     color: var(--global-theme-color);
     border-left: 3px solid var(--global-theme-color);
     padding-left: 1rem;
     margin: 1.5rem 0;
   }
-  article h4 { margin-top: 2.5rem; margin-bottom: 1rem; }
+  article h4 { margin-top: 2.5rem; margin-bottom: 0.5rem; }
+  .publications { margin-top: 0; }
   .publications ol.bibliography { margin-bottom: 0; }
   .publications ol.bibliography li { margin-bottom: 0.75rem; }
 </style>
