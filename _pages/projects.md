@@ -39,7 +39,7 @@ While the conventional picture holds that these perturbations should rapidly bec
 Beyond these quantum aspects, I am interested in the broader phenomenology of inflationary dynamics, and in particular scenarios involving departures from the standard single-field slow-roll paradigm. Examples I have worked on include stochastic effects and quantum diffusion near flat regions in the inflaton potential, localized features in the potential arising from particle production or backreaction, and more complex potential landscapes involving additional fields. These departures leave distinctive observational features, such as primordial non-Gaussianities and enhanced small-scale power, which can lead to scalar-induced gravitational waves and primordial black holes. 
 
 <div class="row justify-content-center mt-3">
-  <div class="col-sm-8">{% include figure.liquid path="assets/img/wigner2.png" class="img-fluid rounded" %}</div>
+  <div class="col-sm-8">{% include figure.liquid path="assets/img/wigner.png" class="img-fluid rounded" %}</div>
 </div>
 <div class="caption">Wigner function (a phase-space representation of the quantum state) for a long-wavelength mode of the curvature perturbation during slow roll (left) and ultra-slow roll (right). During slow roll, the state remains a globally positive Gaussian, and so admits an effective classical, stochastic description. During departures from slow roll, by contrast, the state develops interference fringes and regions of negativity which reflect the presence of quantum coherences.</div>
 
