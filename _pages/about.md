@@ -39,6 +39,7 @@ A central focus of my recent research has been understanding how quantum coheren
 {% include pub-style.html %}
 
 <style>
-  article > h2 { font-size: 1.5rem; margin-top: 2.5rem; margin-bottom: 1rem; }
+  article > h2 { font-size: 1.5rem; margin-top: 2.5rem; margin-bottom: 0.5rem; text-transform: capitalize; }
+  .publications { margin-top: 0; }
   .publications ol.bibliography li { margin-bottom: 1rem; }
 </style>
