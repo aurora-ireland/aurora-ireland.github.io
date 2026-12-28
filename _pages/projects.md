@@ -69,7 +69,7 @@ A central focus of my recent work has been CMB B-mode polarization from post-inf
 <div class="caption"><b>Figure 2.</b> B-mode power spectra measured by SPT-3G (diamonds), SPTpol (empty circles), and BICEP/Keck (filled circles) compared with the predicted contributions from lensing (dot-dashed gray), inflation (dashed blue), and the ECT universality class (solid red). The ECT and inflationary amplitudes are set to their respective 95% CL upper limits. The ECT limit is primarily driven by the absence of excess power at small angular scales (high multipoles).</div>
 
 <div class="row justify-content-center mt-5">
-  <div class="col-sm-8">{% include figure.liquid path="assets/img/ECT_constraints.png" class="img-fluid rounded" %}</div>
+  <div class="col-sm-6">{% include figure.liquid path="assets/img/ECT_constraints.png" class="img-fluid rounded" %}</div>
 </div>
 <div class="caption"><b>Figure 3.</b> Limits on the energy density in gravitational waves today, as parameterized by the spectral density parameter Ω<sub>GW</sub>h<sup>2</sup>. The red shaded region is excluded at 95% CL for gravitational waves from ECT sources, and the dashed red line shows the forecast sensitivity from SPT-3G+. We also show limits (solid shaded) and projected sensitivities (dashed) from various pulsar timing arrays and gravitational-wave interferometers for comparison. Together, these probes span more than twenty orders of magnitude in frequency.</div>
 
