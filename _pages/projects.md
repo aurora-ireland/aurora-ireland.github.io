@@ -42,7 +42,7 @@ Beyond these quantum aspects, I am interested in the broader phenomenology of in
 <div class="row justify-content-center mt-5">
   <div class="col-sm-8">{% include figure.liquid path="assets/img/wigner.png" class="img-fluid rounded" %}</div>
 </div>
-<div class="caption"><b>Figure 1.</b> Wigner function (a phase-space representation of the quantum state) for a long-wavelength mode of the curvature perturbation during slow roll (left) and ultra-slow roll (right). During slow roll, the state remains a globally positive Gaussian, and so admits an effective classical, stochastic description. During departures from slow roll, by contrast, the state develops interference fringes and regions of negativity which reflect the presence of quantum coherences.</div>
+<div class="caption"><b>Figure 1.</b> Wigner function (a phase-space representation of the quantum state) for a long-wavelength mode of the curvature perturbation during slow roll (left) and ultra-slow roll (right). During slow roll, the state remains Gaussian and globally positive, and so admits an effective classical description. By contrast, during departures from slow roll, the state develops interference fringes and regions of negativity which reflect the presence of quantum coherences.</div>
 
 #### Selected Work
 
