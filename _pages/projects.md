@@ -17,7 +17,7 @@ nav_order: 1
     margin: 1.5rem 0;
   }
   article h4 { margin-top: 2.5rem; margin-bottom: 0.5rem; }
-  article hr { margin-top: 2.5rem; margin-bottom: 2rem; }
+  article hr { margin-top: 1.5rem; margin-bottom: 2rem; }
   .publications { margin-top: 0; }
   .publications ol.bibliography { margin-bottom: 0; }
   .publications ol.bibliography li { margin-bottom: 0.75rem; }
