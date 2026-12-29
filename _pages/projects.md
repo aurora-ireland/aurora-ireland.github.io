@@ -124,12 +124,12 @@ First-order phase transitions proceed through the nucleation of true-vacuum bubb
 Reliable predictions for phase-transition dynamics are essential for connecting these possibilities with observations. My work develops improved calculations of several key quantities, such as the bubble wall velocity and the finite-temperature effective potential, which governs the phase transition's thermodynamics. These developments enable more accurate predictions of gravitational wave signals and, in the case of the electroweak phase transition, the baryon asymmetry. This research also connects to my work on primordial gravitational waves and CMB B-mode polarization described above. Since gravitational waves from first-order phase transitions at the electroweak scale are expected to peak in the LISA frequency band, resolving these theoretical uncertainties will be important for interpreting future observations.
 
 <div class="row justify-content-center mt-5">
-  <div class="col-sm-6">{% include figure.liquid path="assets/img/fopt_potential.png" class="img-fluid rounded" %}</div>
+  <div class="col-sm-4">{% include figure.liquid path="assets/img/fopt_potential.png" class="img-fluid rounded" %}</div>
 </div>
 <div class="caption"><b>Figure 6.</b> Schematic evolution of the finite-temperature effective potential for a first-order phase transition. At high temperatures T &gt; T<sub>c</sub> (solid), there is a single minimum at the origin in field space. At the critical temperature T = T<sub>c</sub> (dashed), there exist two degenerate minima separated by a potential barrier. As the temperature continues to fall, T &lt; T<sub>c</sub> (dotted), the minimum at ⟨φ⟩ ≠ 0 becomes the global minimum.</div>
 
 <div class="row justify-content-center mt-5">
-  <div class="col-sm-6">{% include figure.liquid path="assets/img/fopt_vw.png" class="img-fluid rounded" %}</div>
+  <div class="col-sm-4">{% include figure.liquid path="assets/img/fopt_vw.png" class="img-fluid rounded" %}</div>
 </div>
 <div class="caption"><b>Figure 7.</b> The bubble wall velocity v<sub>w</sub> is determined by a competition between the pressure from the vacuum energy released in the transition (latent heat), which drives the bubble to expand into the unbroken phase, and friction from particles in the plasma. This quantity is essential for accurate predictions of the gravitational wave spectrum and, in the case of a first-order electroweak phase transition, the baryon asymmetry.</div>
 
