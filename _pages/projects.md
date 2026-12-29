@@ -23,7 +23,7 @@ nav_order: 1
   .publications ol.bibliography li { margin-bottom: 0.75rem; }
 </style>
 
-[Cosmic Inflation](#inflation) · [Gravitational Waves](#gw) · [Primordial Black Holes](#pbhs) · …
+[Cosmic Inflation](#inflation) · [Gravitational Waves](#gw) · [Primordial Black Holes](#pbhs) · [Cosmological Phase Transitions](#pts) · …
 
 ---
 
@@ -110,3 +110,33 @@ Looking ahead, I am especially interested in how a more complete understanding o
 {% bibliography --query @*[key=Hooper:2023nnl] --group_by none %}
 {% bibliography --query @*[key=Ireland:2024lye] --group_by none %}
 </div>
+
+---
+
+## Cosmological Phase Transitions {#pts}
+
+<p class="lead-statement">First-order phase transitions in the early universe can produce copious gravitational waves signaling new physics beyond the Standard Model, and may have played a role in generating the observed matter-antimatter asymmetry.</p>
+
+The early universe is expected to have undergone a series of phase transitions as it expanded and cooled. These include the QCD phase transition, when quarks and gluons became confined within hadrons, and the electroweak phase transition, when the Higgs field acquired its vacuum expectation value, giving mass to most of the known elementary particles. While both transitions are smooth crossovers in the Standard Model, new physics—such as extended Higgs sectors—can make them first order (i.e. with a potential barrier separating the potential minima, see Fig. 6). Hidden sectors beyond the Standard Model may also undergo first-order phase transitions of their own.
+
+First-order phase transitions proceed through the nucleation of true-vacuum bubbles in the metastable phase. The potential energy differential drives the bubbles to expand into the unbroken phase, perturbing and heating the surrounding plasma as it does so (see Fig. 7). The expansion and collision of these bubbles, together with sound waves and turbulence in the plasma, can source gravitational waves, making first-order phase transitions potential probes of physics beyond the Standard Model. A strongly first-order electroweak phase transition is an especially compelling possibility since it is a prerequisite for electroweak baryogenesis, one of the leading explanations for the observed matter-antimatter asymmetry. 
+
+Reliable predictions for phase-transition dynamics are essential for connecting these possibilities with observations. My work develops improved calculations of several key quantities, such as the bubble wall velocity and the finite-temperature effective potential, which governs the phase transition's thermodynamics. These developments enable more accurate predictions of gravitational wave signals and, in the case of the electroweak phase transition, the baryon asymmetry. This research also connects to my work on primordial gravitational waves and CMB B-mode polarization described above. Since gravitational waves from first-order phase transitions at the electroweak scale are expected to peak in the LISA frequency band, resolving these theoretical uncertainties will be important for interpreting future observations.
+
+<div class="row justify-content-center mt-5">
+  <div class="col-sm-6">{% include figure.liquid path="assets/img/fopt_potential.png" class="img-fluid rounded" %}</div>
+</div>
+<div class="caption"><b>Figure 6.</b> Schematic evolution of the finite-temperature effective potential for a first-order phase transition. At high temperatures T &gt; T<sub>c</sub> (solid), there is a single minimum at the origin in field space. At the critical temperature T = T<sub>c</sub> (dashed), there exist two degenerate minima separated by a potential barrier. As the temperature continues to fall, T &lt; T<sub>c</sub> (dotted), the minimum at ⟨φ⟩ ≠ 0 becomes the global minimum.</div>
+
+<div class="row justify-content-center mt-5">
+  <div class="col-sm-6">{% include figure.liquid path="assets/img/fopt_vw.png" class="img-fluid rounded" %}</div>
+</div>
+<div class="caption"><b>Figure 7.</b> The bubble wall velocity v<sub>w</sub> is determined by a competition between the pressure from the vacuum energy released in the transition (latent heat), which drives the bubble to expand into the unbroken phase, and friction from particles in the plasma. This quantity is essential for accurate predictions of the gravitational wave spectrum and, in the case of a first-order electroweak phase transition, the baryon asymmetry.</div>
+
+#### Selected Work
+
+<div class="publications">
+{% bibliography --query @*[key=Carena:2026rlq] --group_by none %}
+{% bibliography --query @*[key=Carena:2025flp] --group_by none %}
+</div>
+
