@@ -95,12 +95,12 @@ My work explores PBHs in this inflationary context, as well as their cosmologica
 Looking ahead, I am especially interested in how a more complete understanding of PBH formation and population statistics can reveal more about the inflationary perturbations that produced them—in particular, information about the quantum state of these perturbations. During non-slow-roll periods, quantum features develop first far from the origin in phase space, making their effects most pronounced in the tails of probability distributions. Since these same tails govern PBH abundances, the statistics of these rare objects may offer a way to probe the quantum origins of primordial perturbations.
 
 <div class="row justify-content-center mt-5">
-  <div class="col-sm-6">{% include figure.liquid path="assets/img/ECT_spectrum.png" class="img-fluid rounded" %}</div>
+  <div class="col-sm-6">{% include figure.liquid path="assets/img/pbh_formation.png" class="img-fluid rounded" %}</div>
 </div>
 <div class="caption"><b>Figure 4.</b> Features in the inflaton potential (left) can produce localized enhancements of the primordial power spectrum 𝒫<sub>ℛ</sub> (center) resulting in large density perturbations that collapse to form primordial black holes (right). Conversely, primordial black hole abundances constrain the amplitude of small-scale power, and by extension, the dynamics of inflation.</div>
 
 <div class="row justify-content-center mt-5">
-  <div class="col-sm-6">{% include figure.liquid path="assets/img/ECT_constraints.png" class="img-fluid rounded" %}</div>
+  <div class="col-sm-6">{% include figure.liquid path="assets/img/universe_with_pbhs.png" class="img-fluid rounded" %}</div>
 </div>
 <div class="caption"><b>Figure 5.</b> A schematic of the evolution of the universe with (bottom) and without (top) primordial black holes. In addition to sourcing gravitational waves, primordial black holes may help seed structure, potentially leading to early star formation and accelerating galaxy formation.</div>
 
