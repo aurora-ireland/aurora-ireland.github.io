@@ -221,6 +221,7 @@ exclude:
   - _projects/
   - _books/
   - _teachings/
+  - _news/
   - _pages/books.md
   - _pages/dropdown.md
   - _pages/plugins.md
