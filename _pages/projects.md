@@ -85,4 +85,28 @@ A central focus of my recent work has been CMB B-mode polarization from post-inf
 ---
 
 ## Primordial Black Holes {#pbhs}
-…
+
+<p class="lead-statement">Primordial black holes may form from the collapse of rare overdensities in the early universe. In addition to accounting for some or all of the dark matter, they may also be connected to unresolved astrophysical puzzles.</p>
+
+Many inflationary models feature transient departures from slow roll which amplify fluctuations on small scales. When these fluctuations re-enter the horizon following inflation, the entire horizon-sized region may collapse to form a primordial black hole (PBH) if its density contrast exceeds the critical threshold. The mass of the resulting PBH is determined by that contained in the horizon at the time of collapse, and so unlike astrophysical black holes, PBHs can span many decades in mass—from Planck mass to millions of solar masses. The abundance and spatial distribution of PBHs follow in a quantitative way from the shape of the inflaton potential, and so constraints on PBHs can be used to draw inferences about the small-scale power spectrum—and hence inflation (see Fig. 4). 
+
+My work explores PBHs in this inflationary context, as well as their cosmological signatures and potential astrophysical implications. PBH scenarios can produce gravitational waves through several mechanisms, including binary mergers, graviton emission during Hawking evaporation, and scalar-induced gravitational waves associated with their formation. PBHs in the asteroid mass range remain viable dark matter candidates, while more massive PBHs may help explain otherwise puzzling observations, such as the anomalous orbital decays observed in nearby low-mass X-ray binary systems and the apparent excess of supermassive black holes at high redshift. More broadly, PBHs can affect the growth of cosmic structure, potentially facilitating early star formation and accelerating the formation of the first galaxies (see Fig. 5).
+
+Looking ahead, I am especially interested in how a more complete understanding of PBH formation and population statistics can reveal more about the inflationary perturbations that produced them—in particular, information about the quantum state of these perturbations. During non-slow-roll periods, quantum features develop first far from the origin in phase space, making their effects most pronounced in the tails of probability distributions. Since these same tails govern PBH abundances, the statistics of these rare objects may offer a way to probe the quantum origins of primordial perturbations.
+
+<div class="row justify-content-center mt-5">
+  <div class="col-sm-6">{% include figure.liquid path="assets/img/ECT_spectrum.png" class="img-fluid rounded" %}</div>
+</div>
+<div class="caption"><b>Figure 4.</b> Features in the inflaton potential (left) can produce localized enhancements of the primordial power spectrum 𝒫<sub>ℛ</sub> (center) resulting in large density perturbations that collapse to form primordial black holes (right). Conversely, primordial black hole abundances constrain the amplitude of small-scale power, and by extension, the dynamics of inflation.</div>
+
+<div class="row justify-content-center mt-5">
+  <div class="col-sm-6">{% include figure.liquid path="assets/img/ECT_constraints.png" class="img-fluid rounded" %}</div>
+</div>
+<div class="caption"><b>Figure 5.</b> A schematic of the evolution of the universe with (bottom) and without (top) primordial black holes. In addition to sourcing gravitational waves, primordial black holes may help seed structure, potentially leading to early star formation and accelerating galaxy formation.</div>
+
+#### Selected Work
+
+<div class="publications">
+{% bibliography --query @*[key=Hooper:2023nnl] --group_by none %}
+{% bibliography --query @*[key=Ireland:2024lye] --group_by none %}
+</div>
