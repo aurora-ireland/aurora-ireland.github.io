@@ -14,7 +14,7 @@ I think it’s very important to be skeptical, and to not be afraid to question 
 
 <div style="margin-top: 2.5rem;"></div>
 
-When I’m not doing physics, I enjoy long existential walks, distance running, studying languages (mostly Japanese at the moment), and spending time with my cats (Finnian and Tortilla). 
+When I’m not doing physics, I enjoy long existential walks, distance running, learning languages (mostly Japanese at the moment), and spending time with my cats (Finnian and Tortilla). 
 
 <style>
   .photo-grid img { aspect-ratio: 1 / 1; object-fit: cover; width: 100%; }
