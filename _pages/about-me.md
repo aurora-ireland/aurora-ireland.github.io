@@ -25,5 +25,5 @@ When I’m not doing physics, I enjoy long existential walks, distance running, 
   <div class="col-6 col-md-3">{% include figure.liquid path="assets/img/running.jpg" class="img-fluid rounded" %}</div>
   <div class="col-6 col-md-3">{% include figure.liquid path="assets/img/japan_v2.jpg" class="img-fluid rounded" %}</div>
   <div class="col-6 col-md-3">{% include figure.liquid path="assets/img/cats.jpg" class="img-fluid rounded" %}</div>
-  <div class="caption"><b>Figure 1.</b> (a) The lakefront trail near Promontory Point in Chicago, the best place for walks (existential or otherwise); (b) The only photogenic race photo I have ever had taken; (c) The view from Mount Takao (高尾山), west of Tokyo; (d) My cats Finnian (gray) and Tortilla (orange) in a rare moment of mutual tolerance.</div>
+  <div class="caption"><b>Figure 1.</b> (a) The lakefront trail near Promontory Point in Chicago, the best place for walks (existential or otherwise); (b) The only photogenic race photo ever taken of me; (c) The view from Mount Takao (高尾山), west of Tokyo; (d) My cats Finnian (gray) and Tortilla (orange) in a rare moment of mutual tolerance.</div>
 </div>
